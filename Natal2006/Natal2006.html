@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Merry Christmas!!</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <style>
+        body {
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Prendas espalhadas pelo site */
+        .present {
+            position: absolute;
+            width: 65px;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        .present:hover {
+            transform: scale(1.2);
+        }
+
+        /* Instruções */
+        .instructions {
+            font-family: "Comic Sans MS";
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<script src="https://counterapi.com/c.js" async></script>
+
+<body background="background.jpg">
+
+
+<center>
+
+    <!-- POSTAL -->
+    <table bgcolor="#FFF8E7" width="700" height="500" border="5"
+           bordercolor="#B22222" cellpadding="20">
+
+        <tr>
+            <td align="center">
+
+                <font face="Comic Sans MS" size="4" color="green">
+                    ★ ☆ ❄ ★ ☆ ❄ ★ ☆ ❄ ★ ☆
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="7" color="red">
+                    ★ MERRY CHRISTMAS AND HAPPY HOLIDAYS!! ★
+                </font>
+				
+				<br>
+
+				<font face="Comic Sans MS" size="5" color="green">
+					- 2006 -
+				</font>
+
+                <br>
+
+                <font face="Comic Sans MS" size="4" color="green">
+                    HO HO HO!!!
+                </font>
+
+                <br><br>
+
+                <img src="santa.gif" width="150">
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="3" color="black">
+                    I hope you have a wonderful Christmas!<br>
+                    May this festive season be filled with joy,
+                    presents, delicious food<br>
+                    and lots of special moments!
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="5" color="green">
+                    ✦ ❄ ✦ ❄ ✦ ❄ ✦
+                </font>
+
+                <br><br>
+
+                <!-- INSTRUÇÕES DO JOGO -->
+                <font face="Comic Sans MS" size="4" color="red">
+                    🎁 A LITTLE CHRISTMAS CHALLENGE! 🎁
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="3" color="black">
+                    Santa has hidden some presents around this page!<br>
+                    Can you find them all?<br>
+                    Click on each present to open your surprise!
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="3" color="green">
+                    Presents found: <span id="counter">0</span> / 5
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="3" color="green">
+                    ♡ Merry Christmas! ♡
+                </font>
+				
+				<font face="Comic Sans MS" size="3" color="green">
+                    From Doodlenap
+                </font>
+
+            </td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <font face="Comic Sans MS" size="3" color="white">
+        ★ ☆ ★ ☆ ❄ ★ ☆ ★ ☆ ❄ ★ ☆
+    </font>
+
+    <br><br>
+
+    <font face="Courier New" size="2" color="white">
+        Best viewed at 800x600
+    </font>
+
+    <br>
+
+	<font face="Courier New" size="2" color="white">
+    You are visitor #
+		<span class="counterapi"
+          ns="doodlenap-christmas-2026"
+          key="christmas-postal"
+          noIcon="true"
+          noCss="true"
+          noFormatting="true">
+		</span>
+	</font>
+
+    <br><br>
+
+    <font face="Comic Sans MS" size="3" color="yellow">
+        🚧 UNDER CONSTRUCTION 🚧
+    </font>
+
+    <br><br>
+
+    <font face="Comic Sans MS" size="2" color="white">
+        Made with ♥ during Christmas 2000s
+    </font>
+
+</center>
+
+
+<!-- PRENDAS ESCONDIDAS -->
+
+<a href="https://www.youtube.com/watch?v=olMsAy8HTUo"
+   target="_blank" onclick="foundPresent(1)">
+    <img src="present1.gif" class="present" id="present1">
+</a>
+
+<a href="https://www.youtube.com/watch?v=mPN_mOXfPyo"
+   target="_blank" onclick="foundPresent(2)">
+    <img src="present2.gif" class="present" id="present2">
+</a>
+
+<a href="https://www.youtube.com/watch?v=MFJhOmTWnkU"
+   target="_blank" onclick="foundPresent(3)">
+    <img src="present3.gif" class="present" id="present3">
+</a>
+
+<a href="https://www.youtube.com/watch?v=xZ2Z57qDPbw"
+   target="_blank" onclick="foundPresent(4)">
+    <img src="present4.gif" class="present" id="present4">
+</a>
+
+<a href="https://www.youtube.com/watch?v=Es6tTdS7LqQ"
+   target="_blank" onclick="foundPresent(5)">
+    <img src="present5.gif" class="present" id="present5">
+</a>
+
+
+
+
+
+<script>
+
+    // Contador de prendas
+    let found = 0;
+
+    // Colocar as prendas em posições aleatórias
+    function randomPositions() {
+
+        let presents = document.querySelectorAll(".present");
+
+        presents.forEach(function(present) {
+
+            let x = Math.random() * (window.innerWidth - 80);
+            let y = Math.random() * (document.body.scrollHeight - 100);
+
+            present.style.left = x + "px";
+            present.style.top = y + "px";
+
+        });
+
+    }
+
+    // Contar as prendas encontradas
+    function foundPresent(number) {
+
+        let present = document.getElementById("present" + number);
+
+        if (!present.dataset.found) {
+
+            present.dataset.found = "true";
+
+            found++;
+
+            document.getElementById("counter").textContent = found;
+
+            present.style.display = "none";
+
+            if (found === 5) {
+                alert("CONGRATULATIONS!! You found all the presents! Merry Christmas!!");
+            }
+
+        }
+
+    }
+
+    // Executar quando a página carregar
+    window.onload = randomPositions;
+
+</script>
+
+</body>
+</html>
+

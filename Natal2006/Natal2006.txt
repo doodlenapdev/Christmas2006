@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Merry Christmas!!</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body background="background.jpg">
+
+<audio autoplay loop>
+    <source src="christmas.mp3" type="audio/mpeg">
+</audio>
+
+<center>
+
+    <!-- POSTAL -->
+    <table bgcolor="#FFF8E7" width="700" height="500" border="5"
+           bordercolor="#B22222" cellpadding="20">
+
+        <tr>
+            <td align="center">
+
+                <!-- Decoração superior -->
+                <font face="Comic Sans MS" size="4" color="green">
+                    ★ ☆ ❄ ★ ☆ ❄ ★ ☆ ❄ ★ ☆
+                </font>
+
+                <br><br>
+
+                <!-- Título -->
+                <font face="Comic Sans MS" size="7" color="red">
+                    ★ FELIZ NATAL!! ★
+                </font>
+
+                <br>
+
+                <font face="Comic Sans MS" size="4" color="green">
+                    HO HO HO!!! 🎅
+                </font>
+
+                <br><br>
+
+                <!-- GIF principal -->
+                <img src="christmas.gif" width="150">
+
+                <br><br>
+
+                <!-- Pequena mensagem -->
+                <font face="Comic Sans MS" size="4" color="#8B0000">
+                    Um pequeno postal de Natal para ti!
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="3" color="black">
+                    Espero que tenhas um Natal fantástico!<br>
+                    Que esta época seja cheia de alegria,
+                    prendas, comida deliciosa<br>
+                    e muitos momentos especiais!
+                </font>
+
+                <br><br>
+
+                <!-- Separador -->
+                <font face="Comic Sans MS" size="5" color="green">
+                    ✦ ❄ ✦ ❄ ✦ ❄ ✦
+                </font>
+
+                <br><br>
+
+                <!-- Pequenos GIFs com links -->
+                <a href="https://www.youtube.com/watch?v=3CWJNqyub3o"
+                   target="_blank">
+                    <img src="santa.gif" width="65">
+                </a>
+
+                &nbsp;&nbsp;&nbsp;&nbsp;
+
+                <a href="https://www.youtube.com/watch?v=aAkMkVFwAoo"
+                   target="_blank">
+                    <img src="gift.gif" width="65">
+                </a>
+
+                &nbsp;&nbsp;&nbsp;&nbsp;
+
+                <a href="https://www.youtube.com/watch?v=E8gmARGvPlI"
+                   target="_blank">
+                    <img src="snowman.gif" width="75">
+                </a>
+
+                <br><br>
+
+                <!-- Mensagem final -->
+                <font face="Comic Sans MS" size="4" color="red">
+                    BOAS FESTAS E UM PRÓSPERO ANO NOVO!!
+                </font>
+
+                <br><br>
+
+                <font face="Comic Sans MS" size="3" color="green">
+                    ♡ Merry Christmas! ♡
+                </font>
+
+            </td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <!-- Coisas típicas da Internet antiga -->
+    <font face="Comic Sans MS" size="3" color="white">
+        ★ ☆ ★ ☆ ❄ ★ ☆ ★ ☆ ❄ ★ ☆
+    </font>
+
+    <br><br>
+
+    <font face="Courier New" size="2" color="white">
+        Best viewed at 800x600
+    </font>
+
+    <br>
+
+    <font face="Courier New" size="2" color="white">
+        You are visitor #000001
+    </font>
+
+    <br><br>
+
+    <font face="Comic Sans MS" size="3" color="yellow">
+        🚧 UNDER CONSTRUCTION 🚧
+    </font>
+
+    <br><br>
+
+    <font face="Comic Sans MS" size="2" color="white">
+        Made with ♥ during Christmas 2000s
+    </font>
+
+</center>
+
+</body>
+</html>
+```
