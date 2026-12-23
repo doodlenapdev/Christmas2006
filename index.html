@@ -33,22 +33,7 @@
     </style>
 </head>
 
-<script src="https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js"></script>
 
-<script>
-    const counter = new Counter({
-        workspace: "doodlenap-christmas2006"
-    });
-
-    counter.up("christmas-postal")
-        .then(result => {
-            document.getElementById("visits").textContent = result.value;
-        })
-        .catch(error => {
-            console.error("Erro no contador:", error);
-            document.getElementById("visits").textContent = "N/A";
-        });
-</script>
 
 <body background="Background.jpg">
 
@@ -151,11 +136,8 @@
         Best viewed at 800x600
     </font>
 
-    <br>
 
-	<font face="Courier New" size="2" color="white">
-    	You are visitor #<span id="visits">...</span>
-	</font>
+
 
     <br><br>
 
