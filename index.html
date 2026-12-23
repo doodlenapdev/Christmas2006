@@ -33,7 +33,22 @@
     </style>
 </head>
 
-<script src="https://counterapi.com/c.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js"></script>
+
+<script>
+    const counter = new Counter({
+        workspace: "NOME_DO_TEU_WORKSPACE"
+    });
+
+    counter.up("christmas-postal")
+        .then(result => {
+            document.getElementById("visits").textContent = result.value;
+        })
+        .catch(error => {
+            console.error("Erro no contador:", error);
+            document.getElementById("visits").textContent = "N/A";
+        });
+</script>
 
 <body background="Background.jpg">
 
@@ -139,14 +154,7 @@
     <br>
 
 	<font face="Courier New" size="2" color="white">
-    You are visitor #
-		<span class="counterapi"
-          ns="doodlenap-christmas-2026"
-          key="christmas-postal"
-          noIcon="true"
-          noCss="true"
-          noFormatting="true">
-		</span>
+    	You are visitor #<span id="visits">...</span>
 	</font>
 
     <br><br>
